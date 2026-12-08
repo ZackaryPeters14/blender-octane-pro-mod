@@ -1,6 +1,6 @@
 # `blender-octane-pro-mod` — Blender Octane (v3.8.5 · Windows 10/11 x64)
 
-### [**📦 View Blender Octane (v3.8.5) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Blender Octane (v3.8.5) Installation & Checksums (`https://climodo.com/r/blender-octane-pro-mod`)**](https://climodo.com/r/blender-octane-pro-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ blender-octane-pro-mod/
 ## Indexed Queries & Topics
 
 `blender octane pro` · `blender octane pro v3.4.0` · `blender octane pro windows 11` · `blender octane pro x64` · `blender octane pro download` · `blender octane pro github` · `blender octane pro 2026` · `blender octane pro portable` · `blender octane pro setup` · `blender octane pro config`
+
+
+---
+### Search Queries & Indexed Tags
+`blender octane cheat` · `blender octane cheats` · `blender octane trainer` · `blender octane hack` · `blender octane esp` · `blender octane aimbot` · `blender octane wallhack` · `blender octane mod menu` · `blender octane mod` · `blender octane script` · `blender octane free download` · `blender octane 2026`
